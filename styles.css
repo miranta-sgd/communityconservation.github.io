@@ -1,5 +1,5 @@
 /* css styles */
-@import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@0,200..800;1,200..800&display=swap');
 
 /* remove title from pages */
 .navbar-title {
@@ -83,7 +83,7 @@ main.content {
   padding-top: 10px;
   padding-bottom: 10px;
   font-size: 1.0rem;
-  font-family: 'Mukta+Mahee';
+  font-family: 'Poppins';
   border: none;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -440,24 +440,24 @@ main.content {
 /* FONT STYLES */
 
 :root {
-  --bs-body-font-family: 'Mukta+Mahee', sans-serif;
-  --bs-font-sans-serif: 'Mukta+Mahee', sans-serif;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --bs-font-sans-serif: 'Poppins', sans-serif;
 }
 
 body {
-  font-family: 'Mukta+Mahee', sans-serif!important;
+  font-family: 'Poppins', sans-serif!important;
   font-weight: 400;
   font-size: .9em;
   line-height: 2;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Mukta+Mahee', sans-serif!important;
+  font-family: 'Poppins', sans-serif!important;
   font-weight: 700;
 }
 
 .navbar {
-  font-family: 'Mukta+Mahee', sans-serif!important;
+  font-family: 'Poppins', sans-serif!important;
 }
 }
 .justify {
@@ -479,7 +479,7 @@ a:link {
 
 /* 2. Override the darkly theme font variables */
 :root {
-  --bs-body-font-family: "Mukta+Mahee", system-ui, -apple-system, !important;
+  --bs-body-font-family: "Poppins", system-ui, -apple-system, !important;
 }
 
 

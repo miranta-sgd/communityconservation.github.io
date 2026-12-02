@@ -2,6 +2,7 @@
 title: "Previously Funded Projects"
 page-layout: full
 toc: false
+description: "Fly microfarms (Madagascar) and Gharial conservation (Nepal)"
 ---
 
 ::::: hero-slideshow

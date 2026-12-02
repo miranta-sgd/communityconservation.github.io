@@ -2,6 +2,7 @@
 title: "About us"
 toc: false
 page-layout: full
+description: "Discover the team behind the Community Conservation Award"
 ---
 
 ::::: hero-slideshow
@@ -81,7 +82,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <p>Sarah is a research associate in palaeontology at the University of Birmingham with a strong personal interest in community-led conservation biology and a future with mutual benefits between nature and humankind.</p>
 
-![](images/uni of birmingham.png){alt="Logo" width="auto" style="object-fit: contain; vertical-align: top;" fig-alt="The University of Bimingham logo" height="250"}
+<div class="university-logo">
+  <img src="images/uni of birmingham.png" alt="University of Birmingham logo">
+</div>
 :::
 
 ::: image-card
@@ -89,8 +92,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <h3>Dr James Hansford</h3>
 
-<p>[James](https://urldefense.com/v3/https:/www.seresearch.qmul.ac.uk/cbs/people/jhansford/;!!CF15FET90Tp8!FfgQXVbyPszd27fg_0vU52AHp45fYKSmPv_dAG-BGfabv0hP3A6a4Tx2rOVpO2uhtCIy0nApqqz7_-rlhKTxGC6DbuJCPygX_Sui$) is a zoologist and conservation palaeontologist working at the interface of conservation science, palaeobiology, artificial intelligence, and biodiversity policy.</p>
+<p>[James](https://www.seresearch.qmul.ac.uk/cbs/people/jhansford/) is a zoologist and conservation palaeontologist working at the interface of conservation science, palaeobiology, artificial intelligence, and biodiversity policy.</p>
 
-![](images/CBS_logo_blue.png){alt="logo" width="auto" style="object-fit: contain; vertical-align: top;" fig-alt="The Queen Mary University Of London, Centre for Biodiversity and Sustainability" height="200"}
+<div class="university-logo">
+  <img src="images/CBS_logo_blue.png" alt="Queen Mary University of London, Centre for Biodiversity and Sustainability logo">
+</div>
 :::
 :::::

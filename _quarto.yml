@@ -15,12 +15,15 @@ logo:
 
 
 website:
-  #site-url: add domain once we have it
+  title: "Community Conservation Award"
+  description: "Funding locally led conservation and restoration initiatives"
+  site-url: "https://communityconservation.github.io"
   #repo-url: I assume we will need to host it on github or similar
   image: 'images/Logo color.png'
+  image-alt: "Community Conservation Award logo showing a blue human hand and a green leaf in a circle"
   favicon: 'images/Logo icon.png'
-  open-graph: true #internet protocol that uses special meta tags in a webpage's HTML to control how a link looks when shared on social media and messaging apps
   
+  open-graph: true #internet protocol that uses special meta tags in a webpage's HTML to control how a link looks when shared on social media and messaging apps
   twitter-card: true #a snippet of rich preview information that automatically appears when a website URL is shared in a post on X
 
   
@@ -29,7 +32,7 @@ website:
     pinned: true
     collapse: true
     logo: 'images/Logo color.png'
-    logo-alt: "Community Conservation Award logo"
+    logo-alt: "Community Conservation Award logo showing a blue human hand and a green leaf in a circle"
     
     
     left:

@@ -1,8 +1,8 @@
 /* css styles */
 
 /* remove title from pages */
-.quarto-title-block {
-  display: none;
+.navbar-title {
+  display: none !important;
 }
 
 /* FULL WIDTH GOOGLE FORM */
@@ -82,7 +82,7 @@ main.content {
   padding-top: 10px;
   padding-bottom: 10px;
   font-size: 1.0rem;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins';
   border: none;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -432,7 +432,7 @@ main.content {
 @import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
 
 title, .title {
-   font-family: 'Poppins', sans-serif !important;
+   font-family: 'Poppins' !important;
    text-align: normal !important
  }
 
@@ -446,18 +446,18 @@ body, .body {
 
 h1, .h1 {
    font-size: 1.7em;
-   font-family: 'Poppins', sans-serif !important;
+   font-family: 'Poppins', !important;
    font-weight: bold;
  }
  
  h2, .h2 {
-   font-family: 'Poppins', sans-serif !important;
+   font-family: 'Poppins', !important;
    font-weight: bold;
    font-size: 1.4em;
  }
 
 h3, .h3 {
-   font-family: 'Poppins', sans-serif !important;
+   font-family: 'Poppins', !important;
    font-weight: bold;
    font-size: 1.2em;
  }
@@ -481,8 +481,49 @@ a:link {
 
 /* 2. Override the darkly theme font variables */
 :root {
-  --bs-body-font-family: "Poppins", system-ui, -apple-system, sans-serif !important;
+  --bs-body-font-family: "Poppins", system-ui, -apple-system, !important;
 }
+
+
+/* University logos in About Us cards */
+.image-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.university-logo {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  width: 100%;
+}
+
+.university-logo img {
+  max-width: 100%;
+  max-height: 400px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile screens */
+@media (max-width: 700px) {
+  .university-logo {
+    min-height: 120px;
+  }
+
+  .university-logo img {
+    max-height: 100px;
+  }
+}
+
+
+
+
+
 
 html {
   scroll-behavior: smooth;

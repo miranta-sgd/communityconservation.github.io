@@ -74,28 +74,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
 # About Us
 
-::::: image-grid
-::: image-card
+::::::: image-grid
+:::: image-card
 ![](sarah.jpeg){fig-alt="Photo of Sarah"}
 
 <h3>Dr Sarah Jamison-Todd</h3>
 
 <p>Sarah is a research associate in palaeontology at the University of Birmingham with a strong personal interest in community-led conservation biology and a future with mutual benefits between nature and humankind.</p>
 
-<div class="university-logo">
-  <img src="images/uni of birmingham.png" alt="University of Birmingham logo">
-</div>
+::: university-logo
+<img src="images/uni of birmingham.png" alt="University of Birmingham logo"/>
 :::
+::::
 
-::: image-card
+:::: image-card
 ![](james.webp){fig-alt="Photo of James at work"}
 
 <h3>Dr James Hansford</h3>
 
 <p>[James](https://www.seresearch.qmul.ac.uk/cbs/people/jhansford/) is a zoologist and conservation palaeontologist working at the interface of conservation science, palaeobiology, artificial intelligence, and biodiversity policy.</p>
 
-<div class="university-logo">
-  <img src="images/CBS_logo_blue.png" alt="Queen Mary University of London, Centre for Biodiversity and Sustainability logo">
-</div>
+::: university-logo
+<img src="images/CBS_logo_blue.png" alt="Queen Mary University of London, Centre for Biodiversity and Sustainability logo"/>
 :::
-:::::
+::::
+:::::::

@@ -21,7 +21,7 @@ website:
   #repo-url: I assume we will need to host it on github or similar
   image: 'images/Logo color.png'
   image-alt: "Community Conservation Award logo showing a blue human hand and a green leaf in a circle"
-  favicon: 'images/favicon.png'
+  favicon: 'images/Favicon.png'
   
   open-graph: true #internet protocol that uses special meta tags in a webpage's HTML to control how a link looks when shared on social media and messaging apps
   twitter-card: true #a snippet of rich preview information that automatically appears when a website URL is shared in a post on X

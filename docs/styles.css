@@ -539,18 +539,22 @@ a:link {
 }
 
 
-/* Force Poppins throughout the entire website */
-html,
-body,
-body *,
-#quarto-content *,
-.navbar *,
-footer * {
-  font-family: 'Poppins', sans-serif !important;
+html {
+  scroll-behavior: smooth;
 }
 
 
-
-html {
-  scroll-behavior: smooth;
+/* Force Poppins on all Quarto page content */
+html body,
+html body p,
+html body li,
+html body h1,
+html body h2,
+html body h3,
+html body a,
+html body strong,
+html body em,
+html body span,
+html body div {
+  font-family: 'Poppins', sans-serif !important;
 }

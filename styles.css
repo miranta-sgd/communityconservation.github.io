@@ -539,6 +539,18 @@ a:link {
 }
 
 
+/* Force Poppins throughout the entire website */
+html,
+body,
+body *,
+#quarto-content *,
+.navbar *,
+footer * {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+
+
 html {
   scroll-behavior: smooth;
 }

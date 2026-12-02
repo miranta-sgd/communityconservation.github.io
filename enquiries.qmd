@@ -2,7 +2,7 @@
 title: "Enquiries"
 page-layout: full
 toc: false
-description: "Get in touch!"
+description: "Get in touch"
 ---
 
 ::::: hero-slideshow

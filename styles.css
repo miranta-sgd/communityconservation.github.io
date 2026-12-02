@@ -445,19 +445,19 @@ main.content {
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif!important;
   font-weight: 400;
   font-size: .9em;
   line-height: 2;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif!important;
   font-weight: 700;
 }
 
 .navbar {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif!important;
 }
 }
 .justify {

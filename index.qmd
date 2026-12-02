@@ -4,18 +4,14 @@ toc: false
 page-layout: full
 ---
 
-::: hero-slideshow
-<div class="hero-slideshow">
-  <img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active">
-  <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide">
-  <img src="images/humans nature/DSCN3267.jpg" class="hero-slide">
-  <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide">
+::::: hero-slideshow
+:::: hero-slideshow
+<img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active"/> <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide"/> <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide"/> <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide"/> <img src="images/humans nature/DSCN3267.jpg" class="hero-slide"/> <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide"/>
 
-  <div class="hero-credit"></div>
-</div>
+::: hero-credit
 :::
+::::
+:::::
 
 ```{=html}
 <script>

@@ -10,15 +10,15 @@ lightbox:
 
 logo:
   medium:
-    light: images/logo-full-300ppi.png
-    dark: images/logo-white-300ppi.png
+    light: images/Logo color.png
+    dark: images/Logo white.png
 
 
 website:
   #site-url: add domain once we have it
   #repo-url: I assume we will need to host it on github or similar
-  image: 'images/logo-full-300ppi.png'
-  favicon: 'images/logo-icon-300ppi.png'
+  image: 'images/Logo color.png'
+  favicon: 'images/favicon.png'
   open-graph: true #internet protocol that uses special meta tags in a webpage's HTML to control how a link looks when shared on social media and messaging apps
   
   twitter-card: true #a snippet of rich preview information that automatically appears when a website URL is shared in a post on X
@@ -28,7 +28,7 @@ website:
     search: false
     pinned: true
     collapse: true
-    logo: 'images/logo-full-300ppi.png'
+    logo: 'images/Logo color.png'
     logo-alt: "Community Conservation Award logo"
     
     
@@ -44,18 +44,10 @@ website:
     tools: []
   
   page-footer: 
-    background: "#d7c8a7"
+    background: "#b3d7f2"
     
-    left: |
-      2026 All rights reserved.
     center: |
-      Website created by [Science Graphic Design](https://www.sciencegraphicdesign.com/) in Quarto.
-      
-    right:
-      - icon: bluesky
-        href: https://bsky.app/profile/name
-      - icon: instagram
-        href: https://www.instagram.com/profilename
+      Website created by [Science Graphic Design](https://www.sciencegraphicdesign.com/) in Quarto. 2027 All rights reserved.
     
 format:
   html:

@@ -5,13 +5,11 @@
   display: none;
 }
 
-
-/* google form */
-
+/* FULL WIDTH GOOGLE FORM */
 .google-form {
   display: block;
-  width: 100%;
-  max-width: 100%;
+  width: 100% !important;
+  max-width: 100% !important;
   height: 1000px;
   border: none;
   margin: 0;
@@ -19,6 +17,11 @@
   box-sizing: border-box;
 }
 
+/* Make the form container use the full content width */
+main.content {
+  width: 100%;
+  max-width: 100%;
+}
 
 /*-- footer styles --*/
 
@@ -30,7 +33,7 @@
 }
 
 .footer-text h3, .h3 {
-  font-size: .875rem;
+  font-size: .9rem;
   font-weight: 500;
   margin-bottom: 0.5rem;
   margin-top: 0.3rem;
@@ -40,17 +43,17 @@
 }
 
 .footer-text p, .p {
-  font-size: .8 rem;
+  font-size: .6em;
   font-weight: 400;
 }
 
 .footer-text p > a {
-  font-size: .8rem;
+  font-size: .6em;
   font-weight: 400;
 }
 
 .footer-text p > a:hover {
-  font-size: .8rem;
+  font-size: .6em;
   font-weight: 400;
 }
 
@@ -78,8 +81,8 @@
 .navbar {
   padding-top: 10px;
   padding-bottom: 10px;
-  font-size: 1.0em;
-  font-family: 'Mukta Mahee', sans-serif;
+  font-size: 1.0rem;
+  font-family: 'Poppins', sans-serif;
   border: none;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -148,7 +151,7 @@
   z-index: 10;
   padding: 6px 12px;
   background-color: rgba(0, 0, 0, 0.55);
-  color: white;
+  color: #f2f5f7;
   font-size: 0.8rem;
   border-radius: 4px;
 
@@ -161,11 +164,25 @@
   opacity: 1;
 }
 
-#quarto-header .quarto-color-scheme-toggle,
-#quarto-header button[aria-label*="color scheme"],
-#quarto-header button[aria-label*="theme"] {
-  transform: scale(1.5);
-  transform-origin: center;
+
+/* TOGGLE */
+
+/* Make toggle bigger  and Give the button more clickable space */
+
+#quarto-header .quarto-color-scheme-toggle .bi::before {
+  width: 1.3rem !important;
+  height: 1.3rem !important;
+  background-size: 1.3rem 1.3rem !important;
+}
+
+#quarto-header .quarto-color-scheme-toggle {
+  padding: 8px !important;
+  cursor: pointer;
+}
+
+/* Make toggle more visible on hover */
+#quarto-header .quarto-color-scheme-toggle:hover {
+  opacity: 0.7;
 }
 
 /* Remove space between navbar and hero slideshow */
@@ -245,43 +262,42 @@ main.content {
 
 
  /*-- LIGHT MODE --*/
+ 
+ 
+/* toggle light mode */
+.quarto-light .navbar .quarto-color-scheme-toggle .bi::before {
+  filter: brightness(0);
+}
+
 
 .quarto-light .navbar {
-  background-color: #d7c8a7 !important;
+  background-color: #b3d7f2 !important;
 }
 
 .quarto-light .white-background {
-  background-color: #f5efe3;
-}
-
-.quarto-light .grey-background {
-  background-color: #f5efe3;
-}
-
-.quarto-light .blue-background {
-  background-color: #f5efe3;
+  background-color: #f2f5f7;
 }
 
 .quarto-light a {
-  color: #842727;
+  color: #3b7036;
 }
 
 .quarto-light .navbar .nav-item .nav-link.active,
 .navbar .nav-item .nav-link:active {
-  color: #842727 !important; /* Replace with your desired hex colour */
+  color: #3b7036 !important; 
 }
 
 /* 2. Optional: Color when you hover over a navbar item */
 .quarto-light .navbar .nav-item .nav-link:hover {
-  color: #842727 !important; 
+  color: #14490e !important; 
 }
 
  /* buttons - light mode */
 .quarto-light .card-link {
-    background-color: #d7c8a7;
-    color: #565656
-    border-radius: 20px;
-    padding: 1px .5rem;
+    background-color: #255fac;
+    color: #f2f5f7;
+    border-radius: 50px;
+    padding: 1rem 1rem;
     margin-bottom: 0.5rem;
     margin-left: 0.5rem;
     margin-right: 0.5rem;
@@ -290,54 +306,59 @@ main.content {
 }
 
 .quarto-light .card-link:hover {
-    background-color: #d7c8a7;
-    color: #2e1715;
+    background-color: #1f4f8b;
+    color: #f2f5f7;
 }
 
 /* Light mode navbar */
 .quarto-light .navbar {
-  background-color:rgb(231, 203, 169, 0.7) !important;
-  color: #2e1715;
+  background-color: rgb(240, 240, 240, 0.7) !important;
+  color: #1e2833;
 }
 
 /* Navbar links in light mode */
 .quarto-light .navbar a {
-  color: #2e1715;
+  color: #1e2833;
 }
 
 /* Light mode: use the original logo */
 .quarto-light .navbar-brand img {
-  content: url("images/logo-full-300ppi.png");
+  content: url("images/Logo color.png");
 }
 
 /* Overall page background — light mode */
 .quarto-light body {
-  background-color: #f5efe3 !important;
+  background-color: #f2f5f7 !important;
 }
 
 
 .quarto-light #quarto-content,
 .quarto-light main.content {
-  background-color: #f5efe3 !important; 
+  background-color: #f2f5f7 !important; 
 }
+
+
+
 
 
  /*-- DARK MODE --*/
-
-.quarto-dark .navbar {
-  background-color: rgba(30, 30, 30, 0.88) !important;
+ 
+ 
+/* toggle dark */
+.quarto-dark .navbar .quarto-color-scheme-toggle .bi::before {
+  filter: brightness(0) invert(1);
 }
+
+.quarto-dark #quarto-footer,
+.quarto-dark footer.footer,
+.quarto-dark .nav-footer {
+  background-color: #203a51 !important;
+  color: #f2f5f7 !important;
+}
+
 
 .quarto-dark .white-background {
-  background-color: #222222;
-}
-
-.quarto-dark .grey-background {
-  background-color: #2b2b2b;
-}
-
-.quarto-dark .blue-background {
-  background-color: #243638;
+  background-color: #1e2833;
 }
 
 .quarto-dark a {
@@ -347,21 +368,21 @@ main.content {
 
 .quarto-dark .navbar .nav-item .nav-link.active,
 .navbar .nav-item .nav-link:active {
-  color: #268bd2 !important; /* Replace with your desired hex colour */
+  color: #b3ef97 !important; /* Replace with your desired hex colour */
 }
 
 /* 2. Optional: Color when you hover over a navbar item */
 .quarto-dark .navbar .nav-item .nav-link:hover {
-  color: #268bd2 !important; 
+  color: #4aae48 !important; 
 }
 
 
 /* buttons - dark mode */
 .quarto-dark .card-link {
-    background-color: #2e1715;
-    color: #f5efe3;
-    border-radius: 20px;
-    padding: 1px .5rem;
+    background-color: #81b8e2;
+    color: #1e2833;
+    border-radius: 50px;
+    padding: 1rem 1rem;
     margin-bottom: 0.5rem;
     margin-left: 0.5rem;
     margin-right: 0.5rem;
@@ -370,13 +391,13 @@ main.content {
 }
 
 .quarto-dark .card-link:hover {
-    background-color: #302221;
-    color: #f5efe3;
+    background-color: #297cc0;
+    color: #1e2833;
 }
 
 /* Dark mode navbar */
 .quarto-dark .navbar {
-  background-color: rgb(0, 0, 1, 0.75) !important;
+  background-color: rgb(32, 58, 81, 0.75) !important;
   color: #f5efe3;
 }
 
@@ -387,18 +408,23 @@ main.content {
 
 /* Dark mode: use the white logo */
 .quarto-dark .navbar-brand img {
-  content: url("images/logo-white-300ppi.png");
+  content: url("images/Logo white.png");
 }
 
 /* Overall page background — dark mode */
 .quarto-dark body {
-  background-color: #1d1514 !important;
+  background-color: #1e2833 !important;
 }
 
 .quarto-dark #quarto-content,
 .quarto-dark main.content {
-  background-color: #1d1514 !important;
+  background-color: #1e2833 !important;
 }
+
+
+
+
+
 
 /* font styles: font, size, style */
 
@@ -406,33 +432,34 @@ main.content {
 @import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
 
 title, .title {
-   font-family: 'Mukta Mahee', sans-serif !important;
+   font-family: 'Poppins', sans-serif !important;
    text-align: normal !important
  }
 
 body, .body {
-   font-family: "Mukta Mahee", sans-serif !important;
+   font-family: "Poppins", sans-serif !important;
    font-weight: 400;
    font-style: normal;
-   font-size: 1.1em;
+   font-size: .9em;
+   line-height: 2!important;
  }
 
 h1, .h1 {
-   font-size: 1.6em;
-   font-family: 'Mukta Mahee', sans-serif !important;
+   font-size: 1.7em;
+   font-family: 'Poppins', sans-serif !important;
    font-weight: bold;
  }
  
  h2, .h2 {
-   font-family: 'Mukta Mahee', sans-serif !important;
+   font-family: 'Poppins', sans-serif !important;
    font-weight: bold;
-   font-size: 1.2em;
+   font-size: 1.4em;
  }
 
 h3, .h3 {
-   font-family: 'Mukta Mahee', sans-serif !important;
+   font-family: 'Poppins', sans-serif !important;
    font-weight: bold;
-   font-size: 1em;
+   font-size: 1.2em;
  }
 
 .justify {
@@ -454,7 +481,7 @@ a:link {
 
 /* 2. Override the darkly theme font variables */
 :root {
-  --bs-body-font-family: "Mukta Mahee", system-ui, -apple-system, sans-serif !important;
+  --bs-body-font-family: "Poppins", system-ui, -apple-system, sans-serif !important;
 }
 
 html {

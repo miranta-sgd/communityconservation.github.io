@@ -4,19 +4,14 @@ toc: false
 page-layout: full
 ---
 
+::::: hero-slideshow
+:::: hero-slideshow
+<img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active"/> <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide"/> <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide"/> <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide"/> <img src="images/humans nature/DSCN3267.jpg" class="hero-slide"/> <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide"/>
 
-::: hero-slideshow
-<div class="hero-slideshow">
-  <img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active">
-  <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide">
-  <img src="images/humans nature/DSCN3267.jpg" class="hero-slide">
-  <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide">
-
-  <div class="hero-credit"></div>
-</div>
+::: hero-credit
 :::
+::::
+:::::
 
 ```{=html}
 <script>
@@ -76,36 +71,26 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 ```
 
-
 # About Us
 
 ::::: image-grid
 ::: image-card
-<img src="sarah.jpeg"/>
+![](sarah.jpeg){fig-alt="Photo of Sarah"}
 
 <h3>Dr Sarah Jamison-Todd</h3>
 
 <p>Sarah is a research associate in palaeontology at the University of Birmingham with a strong personal interest in community-led conservation biology and a future with mutual benefits between nature and humankind.</p>
 
-```{=html}
-<img src="images/uni of birmingham.png" style="width: auto; height: 250px; object-fit: contain; vertical-align: top;" alt="Logo">
-```
-
- 
- 
+![](images/uni of birmingham.png){alt="Logo" width="auto" style="object-fit: contain; vertical-align: top;" fig-alt="The University of Bimingham logo" height="250"}
 :::
 
 ::: image-card
-<img src="james.webp"/>
+![](james.webp){fig-alt="Photo of James at work"}
 
 <h3>Dr James Hansford</h3>
 
-<p>James is a zoologist and conservation palaeontologist working at the interface of conservation science, palaeobiology, artificial intelligence, and biodiversity policy.</p>
+<p>[James](https://urldefense.com/v3/https:/www.seresearch.qmul.ac.uk/cbs/people/jhansford/;!!CF15FET90Tp8!FfgQXVbyPszd27fg_0vU52AHp45fYKSmPv_dAG-BGfabv0hP3A6a4Tx2rOVpO2uhtCIy0nApqqz7_-rlhKTxGC6DbuJCPygX_Sui$) is a zoologist and conservation palaeontologist working at the interface of conservation science, palaeobiology, artificial intelligence, and biodiversity policy.</p>
 
-```{=html}
-<img src="images/CBS_logo_blue.png" style="width: auto; height: 200px; object-fit: contain; vertical-align: top;" alt="Logo">
-```
-
-
+![](images/CBS_logo_blue.png){alt="logo" width="auto" style="object-fit: contain; vertical-align: top;" fig-alt="The Queen Mary University Of London, Centre for Biodiversity and Sustainability" height="200"}
 :::
 :::::

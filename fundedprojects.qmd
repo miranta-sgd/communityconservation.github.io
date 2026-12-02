@@ -4,19 +4,14 @@ page-layout: full
 toc: false
 ---
 
+::::: hero-slideshow
+:::: hero-slideshow
+<img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active"/> <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide"/> <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide"/> <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide"/> <img src="images/humans nature/DSCN3267.jpg" class="hero-slide"/> <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide"/>
 
-::: hero-slideshow
-<div class="hero-slideshow">
-  <img src="images/humans nature/01 MBC team shows BSF larvae to farmers (Nov 2024).jpg" class="hero-slide active">
-  <img src="images/humans nature/08 Working frass into the soil, Tahiana farm (Dec 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/10 BSF fly cage over pond (Apr 2025).jpg" class="hero-slide">
-  <img src="images/humans nature/11 Farmers with BSF products (Nov 2024).jpg" class="hero-slide">
-  <img src="images/humans nature/DSCN3267.jpg" class="hero-slide">
-  <img src="images/humans nature/Phoebe and Basanta credit Prakash Basnet.png" class="hero-slide">
-
-  <div class="hero-credit"></div>
-</div>
+::: hero-credit
 :::
+::::
+:::::
 
 ```{=html}
 <script>
@@ -76,14 +71,13 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 ```
 
-
 # Previously funded projects
 
 We are so proud to have sponsored two projects so far:
 
 ::::: image-grid
 ::: image-card
-<img src="images/Madagascar farms/03 Dried BSF larvae at a small farm (Nov 2024).jpg"/>
+![](images/Madagascar farms/03 Dried BSF larvae at a small farm (Nov 2024).jpg){fig-alt="A person holding a yield from one of the microfarms"}
 
 <h2>Black Soldier Fly microfarms in Madagascar</h2>
 
@@ -94,11 +88,10 @@ We are so proud to have sponsored two projects so far:
 <p>**Project website:** [Madagascar Bio](https://www.madagascarbio.org/bsf-farms.html)</p>
 
 <p>Image credit: The BSF team (?)</p>
-
 :::
 
 ::: image-card
-<img src="images/croc/adult gharial holding.png"/>
+![](images/croc/adult gharial holding.png){fig-alt="Photo of Phoebe and a gharial"}
 
 <h2>Gharial conservation in Nepal</h2>
 
@@ -107,6 +100,7 @@ We are so proud to have sponsored two projects so far:
 <p>**Project leader:** Dr Phoebe Griffith</p>
 
 <p>**Project website:** [Himalayan Nature](https://www.himalayannature.org/works/projects/himalayan-gharial-project/)</p>
+
 <p>Image credit: The Himalayan Gharial team (?)</p>
 :::
 :::::

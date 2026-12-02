@@ -434,7 +434,7 @@ main.content {
 /* font styles: font, size, style */
 
 /*@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,200..800;1,200..800&display=swap'); */
-@import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 title, .title {
    font-family: 'Poppins' !important;
@@ -448,24 +448,27 @@ body, .body {
    font-size: .9em;
    line-height: 2!important;
  }
-
 h1, .h1 {
-   font-size: 1.7em;
-   font-family: 'Poppins', !important;
-   font-weight: bold;
- }
- 
- h2, .h2 {
-   font-family: 'Poppins', !important;
-   font-weight: bold;
-   font-size: 1.4em;
- }
+  font-size: 1.7em;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+}
+
+h2, .h2 {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 1.4em;
+}
 
 h3, .h3 {
-   font-family: 'Poppins', !important;
-   font-weight: bold;
-   font-size: 1.2em;
- }
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 1.2em;
+}
+
+.navbar {
+  font-family: 'Poppins', sans-serif !important;
+}
 
 .justify {
   text-align: justify !important
@@ -513,6 +516,7 @@ a:link {
   height: auto;
   object-fit: contain;
 }
+
 
 /* Mobile screens */
 @media (max-width: 700px) {

@@ -493,7 +493,7 @@ a:link {
 }
 
 .university-logo {
-  min-height: 200px;
+  min-height: 120px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -503,7 +503,7 @@ a:link {
 
 .university-logo img {
   max-width: 100%;
-  max-height: 400px;
+  max-height: 150px;
   width: auto;
   height: auto;
   object-fit: contain;

@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ::::::: image-grid
 :::: image-card
-![](sarah.jpeg){fig-alt="Photo of Sarah"}
+![](images/sarah.jpeg){fig-alt="Photo of Sarah"}
 
 <h3>Dr Sarah Jamison-Todd</h3>
 
@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
 ::::
 
 :::: image-card
-![](james.webp){fig-alt="Photo of James at work"}
+![](images/james.webp){fig-alt="Photo of James at work"}
 
 <h3>Dr James Hansford</h3>
 
